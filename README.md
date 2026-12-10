@@ -25,7 +25,7 @@
  
 <p align="center">
   <a href="https://app.hackthebox.com/users/400167"><img src="https://www.hackthebox.com/badge/image/400167" alt="Hack The Box badge" width="30%" /></a>
-  <a href="https://tryhackme.com/p/und3rfl0w"><img src="https://tryhackme-badges.s3.amazonaws.com/und3rfl0w.png" alt="TryHackMe badge" height="130" /></a>
+  <a href="https://tryhackme.com/p/und3rfl0w"><img src="https://cdn-images.tryhackme.com/public-profile/und3rfl0w/badge-3eef622f13d5.png" alt="TryHackMe badge" height="70" width="200" /></a>
 </p>
 
 <h2 align="center">⚔️ Areas of Expertise</h2>
