@@ -1,7 +1,7 @@
 <h1 align="center">Rafid Ghani Mahadri</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1200&color=A3A3A3&center=true&vCenter=true&width=500&lines=Informatics+%40+UNS;Reverse+Engineering+%26+Security;System+Internals" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1200&color=A3A3A3&center=true&vCenter=true&width=500&lines=Informatics+%40+UNS;Cysec Wannabe" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 | Area | Tools |
 | :--- | :--- |
-| Security | Web Exploitation · Reverse Engineering · Binary Exploitation · Cryptography · Forensics · OSINT |
+| Security | Web Exploitation |
 | Languages | C · C++ · Python · JavaScript · TypeScript · PHP · Bash |
 | RE & Pwn | IDA Pro · Ghidra · GDB · pwndbg · Frida · Burp Suite · SageMath |
 | Forensics | Wireshark · Volatility 3 · Autopsy · FTK Imager |
