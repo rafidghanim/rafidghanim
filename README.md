@@ -21,13 +21,40 @@
 
 <br />
 
-| Area | Tools |
-| :--- | :--- |
-| Security | Web Exploitation |
-| Languages | C · Python · JavaScript · PHP · Bash |
-| RE & Pwn | IDA Pro · GDB · Burp Suite · SageMath |
-| Forensics | Wireshark · Volatility 3 |
-| Dev & Infra | Linux · Docker · React · Vite · PostgreSQL · Git |
+<table align="center">
+  <tr>
+    <th>Category</th>
+    <th>Tools & Technologies</th>
+  </tr>
+  <tr>
+    <td>Languages</td>
+    <td>C · Python · JavaScript · PHP · Bash</td>
+  </tr>
+  <tr>
+    <td>Security</td>
+    <td>Burp Suite</td>
+  </tr>
+  <tr>
+    <td>Reverse Engineering</td>
+    <td>IDA Pro · GDB</td>
+  </tr>
+  <tr>
+    <td>Mathematics</td>
+    <td>SageMath</td>
+  </tr>
+  <tr>
+    <td>Forensics</td>
+    <td>Wireshark · Volatility 3</td>
+  </tr>
+  <tr>
+    <td>Development</td>
+    <td>React · Vite · PostgreSQL</td>
+  </tr>
+  <tr>
+    <td>Environment</td>
+    <td>Linux · Docker · Git</td>
+  </tr>
+</table>
 
 <br />
 
